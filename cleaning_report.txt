@@ -1,0 +1,20 @@
+Cleaning report
+  rows_before: 126
+  date_values_not_iso: 58
+  city_values_needing_standardisation: 35
+  price_values_with_rupee_formatting: 27
+  blank_quantities: 10
+  status_values_needing_standardisation: 51
+  exact_duplicate_rows_removed: 6
+  rows_after: 120
+  blank_quantities_kept_missing: 10
+  unreadable_dates: 0
+Revenue by city (Delivered orders only; INR):
+   city  revenue_inr
+   Pune      23609.0
+ Jaipur      18804.0
+Lucknow      18788.0
+ Mumbai      18273.0
+ Indore      15926.0
+ Nagpur      12019.0
+Delivered rows excluded because quantity was missing: 4
